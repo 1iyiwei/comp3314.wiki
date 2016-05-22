@@ -1,0 +1,37 @@
+''' Comp3314 - Machine Learning '''
+
+== Information ==
+Time
+
+
+Place
+* [http://www.adqa.hku.hk/exam/room/Facilities.htm?CBA CBA] - for lectures
+* HW 311 & 312 - for tutorials
+
+Mediums
+* [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
+** If you are not enrolled in the class, you can still access as a guest. Just go to [http://www.cs.hku.hk/programme/courses-offered.jsp here], click the link "COMP3314", click "Non-enrolled student", and then login with your HKU Portal account.
+
+Course instructor
+* [http://www.liyiwei.org Li-Yi WEI]
+
+Tutor
+
+== Prerequisite ==
+* Math
+** Calculus
+** Linear Algebra
+** Probability
+* Coding
+** Python
+
+== Grading ==
+* Continuous assessment (50%)
+* Final exam (50%)
+
+== Reading ==
+* [https://github.com/rasbt/python-machine-learning-book Python Machine Learning], by Sebastian Raschka
+
+== [[Schedule]] ==
+
+* [https://intranet.cs.hku.hk/csintranet/contents/timetable/tt1617-1.pdf CS timetable 2016 Autumn]
