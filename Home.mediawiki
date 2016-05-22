@@ -24,6 +24,8 @@ Tutor
 ** Probability
 * Coding
 ** Python
+* Tools
+** git
 
 == Grading ==
 * Continuous assessment (50%)
@@ -31,6 +33,7 @@ Tutor
 
 == Reading ==
 * [https://github.com/rasbt/python-machine-learning-book Python Machine Learning], by Sebastian Raschka
+** [http://scikit-learn.org/ scikit-learn]
 
 == [[Schedule]] ==
 
