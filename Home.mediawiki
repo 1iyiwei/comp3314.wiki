@@ -23,7 +23,7 @@ Tutor
 ** Linear Algebra
 ** Probability
 * Coding
-** Python [http://i.imgur.com/KGrV41o.png]
+** Python [[http://i.imgur.com/KY35Juv.png]]
 * Tools
 ** git
 
