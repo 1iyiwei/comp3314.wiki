@@ -1,0 +1,6 @@
+'''The schedule might change subject to class progress.'''
+
+=Support vector machine=
+'''Reading'''
+*[https://github.com/rasbt/python-machine-learning-book Chapter 3]
+*[http://www.eric-kim.net/eric-kim-net/posts/1/kernel_trick.html The kernel trick]
