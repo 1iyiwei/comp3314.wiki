@@ -2,5 +2,8 @@
 
 =Support vector machine=
 '''Reading'''
-*[https://github.com/rasbt/python-machine-learning-book Chapter 3]
+*[https://github.com/rasbt/python-machine-learning-book PML Chapter 3]
+** Key ideas and code
+*[http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/ IMP Chapter 13]
+** More math details
 *[http://www.eric-kim.net/eric-kim-net/posts/1/kernel_trick.html The kernel trick]
