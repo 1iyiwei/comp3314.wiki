@@ -26,6 +26,7 @@ Tutor
 ** [http://sebastianraschka.com/blog/2015/why-python.html Python] [[http://i.imgur.com/KY35Juv.png]]
 * Tools
 ** [http://scikit-learn.org/ scikit-learn]
+** Anaconda
 ** git
 
 == Grading ==
