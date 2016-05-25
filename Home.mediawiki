@@ -12,7 +12,7 @@ Mediums
 * [http://moodle.hku.hk/course/view.php?id=35642 Moodle]
 ** If you are not enrolled in the class, you can still access as a guest. Just go to [http://www.cs.hku.hk/programme/courses-offered.jsp here], click the link "COMP3314", click "Non-enrolled student", and then login with your HKU Portal account.
 
-Course instructor
+Prof
 * [http://www.liyiwei.org Li-Yi WEI]
 
 Tutor
@@ -23,9 +23,9 @@ Tutor
 ** Linear Algebra
 ** Probability
 * Coding
-** Python [[http://i.imgur.com/KY35Juv.png]]
-*** [http://sebastianraschka.com/blog/2015/why-python.html why] 
+** [http://sebastianraschka.com/blog/2015/why-python.html Python] [[http://i.imgur.com/KY35Juv.png]]
 * Tools
+** [http://scikit-learn.org/ scikit-learn]
 ** git
 
 == Grading ==
@@ -34,7 +34,6 @@ Tutor
 
 == Reading ==
 * [https://github.com/rasbt/python-machine-learning-book Python Machine Learning], by Sebastian Raschka
-** [http://scikit-learn.org/ scikit-learn]
 * [http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/ Introduction to Machine Learning], by Ethem Alpaydin
 
 == [[Schedule]] ==
