@@ -24,11 +24,12 @@ Tutor
 ** Probability
 * Coding
 ** Python [[http://i.imgur.com/KY35Juv.png]]
+*** [http://sebastianraschka.com/blog/2015/why-python.html why] 
 * Tools
 ** git
 
 == Grading ==
-* Continuous assessment (50%)
+* Assignments (50%)
 * Final exam (50%)
 
 == Reading ==
