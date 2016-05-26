@@ -10,7 +10,7 @@ Place
 
 Mediums
 * [Moodle](http://moodle.hku.hk/course/view.php?id=35642)
-** If you are not enrolled in the class, you can still access as a guest. Just go to [here](http://www.cs.hku.hk/programme/courses-offered.jsp), click the link "COMP3314", click "Non-enrolled student", and then login with your HKU Portal account.
+  * If you are not enrolled in the class, you can still access as a guest. Just go to [here](http://www.cs.hku.hk/programme/courses-offered.jsp), click the link "COMP3314", click "Non-enrolled student", and then login with your HKU Portal account.
 
 Prof
 * [Li-Yi WEI](http://www.liyiwei.org)
@@ -22,9 +22,9 @@ Tutor
   * Calculus
   * Linear Algebra
   * Probability
-  * Optimization
+  - Optimization
 * Coding
-  * [Python](http://sebastianraschka.com/blog/2015/why-python.html Python) [[http://i.imgur.com/KY35Juv.png]]
+  * [Python](http://sebastianraschka.com/blog/2015/why-python.html) [[http://i.imgur.com/KY35Juv.png]]
 * Tools
   * [scikit-learn](http://scikit-learn.org/)
   * [Anaconda](https://www.continuum.io/anaconda)
