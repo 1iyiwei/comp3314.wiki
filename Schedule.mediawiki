@@ -1,8 +1,9 @@
 '''The schedule might change subject to class progress.'''
 
-*[https://github.com/rasbt/python-machine-learning-book PML]
+We refer to the following books along with additional resources.
+*[https://github.com/rasbt/python-machine-learning-book PML]: Python Machine Learning, by Sebastian Raschka
 ** Key ideas and code
-*[http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/ IMP]
+*[http://www.cmpe.boun.edu.tr/~ethem/i2ml2e/ IML],  Introduction to Machine Learning, by Ethem Alpaydin
 ** More math and algorithm details
 
 =Introduction=
@@ -15,10 +16,10 @@
 =Simple neurons=
 '''Reading'''
 *PML Chapter 2
-*IMP Chapter 10.1-10.4, linear discrimination)
+*IML Chapter 10.1-10.4, linear discrimination
 
 =Support vector machine=
 '''Reading'''
 *PML Chapter 3
-*IMP Chapter 13
+*IML Chapter 13
 *[http://www.eric-kim.net/eric-kim-net/posts/1/kernel_trick.html The kernel trick]
